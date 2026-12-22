@@ -1,22 +1,40 @@
-### Hello, I'm Angelo Trentin! 👋
-<p>Developer focused on Front-End, UX/UI Design, and system optimization. My experience merges the logic of IT with the aesthetics of Design, always seeking to create functional, intuitive, and high-visual-impact solutions.</p>
+# Angelo Trentin
 
-### Technical Skills and Tools
-<p>An overview of my main stacks in Development and Design:</p>
+IT Support Analyst focused on **TOTVS Protheus ERP**, full-stack web applications, and **UX/UI Design**. My work blends enterprise IT infrastructure and systems support with modern web development and design—always aiming to build practical, clean, and reliable solutions.
 
-## Development
-<p>Languages & Frameworks: C#, .NET, Blazor, BootStrap, HTML, CSS, JavaScript.</p> <p>Databases: SQL Server.</p> <p>Automation & Scripts: Python (PyAutoGUI, Selenium, Pandas), RPA.</p> <p>Version Control: Git/GitHub ,Azure DevOps.</p> <p>Other Technologies: API REST/JSON.</p>
+---
 
-## Design & UX/UI
-<p>Tools: Photoshop (advanced), Figma, Illustrator, Premiere, CapCut.</p> <p>Concepts: Design System, UX/UI Design, Branding, SEO.</p> <p>Web Design: WordPress, cPanel, HostGator.</p>
+## Current Role & Focus
+- **IT Support Analyst @ Logithink** (since Nov 2025): Supporting **TOTVS Protheus** environments (user permissions, groups, privileges, APSDU, digital certificates, GFE, SIGAWMS, UPDBATCH patch/release deployments, and TCLOUD), alongside Active Directory, Microsoft 365/Exchange, Google Workspace, GLPI, and monitoring via Zabbix and Grafana.
+- **Independent Projects (MEI — AT Performance & Manutenção):** Developing mobile-first web apps with AI integration (voice commands and automated document parsing), PC optimization, web design, and visual identity.
+
+---
+
+## Technical Skills & Tools
+
+### Development & Web
+- **Modern Web:** Next.js, TypeScript, Tailwind CSS, JavaScript, HTML, CSS, Bootstrap.
+- **Backend & .NET:** C#, .NET, Blazor, REST APIs / JSON.
+- **Databases & BaaS:** Supabase (PostgreSQL), SQL Server.
+- **Deploy & Cloud:** Vercel, Git / GitHub, Azure DevOps, cPanel, HostGator.
+
+### ERP, IT & Automation
+- **TOTVS Protheus:** APSDU, UPDBATCH, GFE, SIGAWMS, Digital Certificates, User & Access Management, TCLOUD.
+- **AI & Automation:** Gemini API (structured JSON, voice workflows, PDF/image parsing), XML parsing, Python (PyAutoGUI, Selenium, Pandas, TOTVS Interface Robot / TIR), RPA, n8n.
+- **Infrastructure & Monitoring:** Active Directory, Microsoft 365 / Exchange, Google Workspace, Zabbix, Grafana, GLPI.
+
+### Design & UX/UI
+- **Tools:** Photoshop (advanced), Figma, Illustrator, Premiere Pro, CapCut.
+- **Concepts & Web:** Design Systems, UX/UI Design, Branding, SEO, WordPress.
+
+---
 
 ## Academic Background
-<p>Information Technology Management (GTI): Fatec Dom Amaury Castanho (2024).</p> <p>Computer Engineering: Univesp (Expected completion in 2028).</p>
- 
-<div>
-    <a href="mailto:angelohtrentin@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a> 
-    <a href="https://www.behance.net/angelo_trentin" target="_blank"><img src="https://img.shields.io/badge/-Behance-blue?style=for-the-badge&logo=behance&logoColor=white" target="_blank"></a>
-    <a href="https://www.linkedin.com/in/angelo-matheus-alves-trentin-b33092178/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-    <a href="https://instagram.com/angelinhowgg" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-    <a href = "http://api.whatsapp.com/send?1=pt_BR&phone=5515998514380" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
-</div>
+- **B.S. in Computer Engineering:** Univesp *(Expected completion: 2028)*
+- **A.S. in Information Technology Management (GTI):** Fatec Dom Amaury Castanho *(Completed: 2024)*
+
+---
+
+## Featured Projects
+- **Batataria Bom Tempero — Financial Management PWA:** Mobile-first web app built with Next.js, TypeScript, Tailwind CSS, Supabase, and Vercel. Includes delivery driver payout rules, recurring expenses, installment tracking, voice commands powered by Gemini API, and automated NF-e XML / PDF / image reading with confirmation workflows.
+- **Psychopedagogy Clinic Management App** *(In development)*: Web app for managing patients, weekly attendance tracking, fixed monthly vs. per-session billing, WhatsApp billing message generation, financial controls, voice commands, and XML/PDF/boleto parsing.
